@@ -1,4 +1,3 @@
-# SPAnish Copy Number Alteration Collaborative Server
 ![alt logo][logo]
 
 
