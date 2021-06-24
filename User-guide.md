@@ -6,7 +6,7 @@ SPACNACS is a crowdsourcing initiative to provide information about **C**opy **N
 
 The sequences were contributed by different consortiums and projects, including groups from the Spanish Network for Research in Rare Diseases, [CIBERER](https://www.ciberer.es/), results from the [EnoD](https://www.ciberer.es/en/transversal-programmes/scientific-projects/undiagnosed-rare-diseases-programme-enod), the [Project Genome 1000 Navarra](https://www.nagen1000navarra.es/en) and other research groups and initiatives across Spain.
 
-SPACNACS is an open resource available at [http://csvs.clinbioinfosspa.es/cnv](http://csvs.clinbioinfosspa.es/SPACNACS)
+SPACNACS is an open resource available at [http://csvs.clinbioinfosspa.es/SPACNACS](http://csvs.clinbioinfosspa.es/SPACNACS)
 
 
 ## <a name="TOC">Table of content</a>
@@ -91,7 +91,7 @@ We provide and extensive annotation of CNVs with clinical relevant databases. A 
 ## <a name="citation">Citation</a>
 By downloading data from the Spanish CNV DataBase you accept the obligation of acknowledge its use in any publication, presentation, conference, poster or any public event in which you present results obtained in any way using the data downloaded.
 
-To acknowledge the use of Spanish CNV Database data use a sentence similar to this one: “These results were obtained using Spanish CNV DataBase data ( http://csvs.babelomics.org/SPACNACS)".
+To acknowledge the use of Spanish CNV Database data use a sentence similar to this one: “These results were obtained using Spanish CNV DataBase data (http://csvs.babelomics.org/SPACNACS)".
 
 <!-- and in any publication you must cite the reference:-->
 
