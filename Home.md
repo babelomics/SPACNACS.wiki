@@ -1,5 +1,4 @@
-![alt logo][logo]
-
+ <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/logo.svg" alt="SPACNACS" width="600">
 
 SPACNACS is a crowdsourcing initiative to provide information about **C**opy **N**umber **V**ariations of the Spanish population to the scientific/medical community. We accept submissions from WES or WGS, no matter whether these come from healthy or diseased individuals.
 
@@ -100,7 +99,6 @@ To acknowledge the use of Spanish CNV Database data use a sentence similar to th
 
 
 [fig1]: https://github.com/babelomics/SPACNACS/blob/develop/images/interface.svg "Web interface"
-[logo]: https://github.com/babelomics/SPACNACS/blob/develop/images/logo.svg "logo"
 [searchRegion]: https://github.com/babelomics/SPACNACS/blob/develop/images/searchRegion.svg "search region"
 [igvToolbar]: https://github.com/babelomics/SPACNACS/blob/develop/images/igv_toolbar.svg "igv toolbar"
 [annotation]: https://github.com/babelomics/SPACNACS/blob/develop/images/annotation.svg "annotation"
