@@ -64,6 +64,10 @@ This section controls the CNVs displayed in the _CNVs_ track. By default, the wh
 
 * **Samples**. Despite gene pleiotropy cannot be completely ruled out, samples were binned at higher disease ICD10 categories. The main objetive is using the repository as a pseudo-control population for finding new disease-causing CNVs, with the idea that ‘disease A is a healthy control for disease B’. Additionally, samples can also be filtered out according to their main [HPO](https://hpo.jax.org/app/) or the gender. 
 
+* **Sequencing type**.Use this filter to show _exomes_, _genomes_ or both. By default is checked _genome_
+
+* **Pipeline**. This filter is used to select the set of bioinformatics algorithms used. Currently there is information obtained through _manta_ and _gridss_.
+
 ### <a name="filtering_panel">Filtering status panel</a>
 The filtering status section provides a summary of the filters applied to the CNV database. Default filters includes the whole database. Use the "X" button to remove a filter or the [Search panel](#interface_search) to add or remove filters.
 
