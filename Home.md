@@ -64,7 +64,7 @@ This section controls the CNVs displayed in the _CNVs_ track. By default, the wh
 
 * **Samples**. Despite gene pleiotropy cannot be completely ruled out, samples were binned at higher disease ICD10 categories. The main objetive is using the repository as a pseudo-control population for finding new disease-causing CNVs, with the idea that ‘disease A is a healthy control for disease B’. Additionally, samples can also be filtered out according to their main [HPO](https://hpo.jax.org/app/) or the gender. 
 
-* **Sequencing type**.Use this filter to show _exomes_, _genomes_ or both. By default is checked _genome_
+* **Sequencing type**.Use this filter to show _exomes_, _genomes_ or both. By default is checked _genome_.
 
 * **Pipeline**. This filter is used to select the set of bioinformatics algorithms used. Currently there is information obtained through _manta_ and _gridss_.
 
@@ -72,6 +72,16 @@ This section controls the CNVs displayed in the _CNVs_ track. By default, the wh
 The filtering status section provides a summary of the filters applied to the CNV database. Default filters includes the whole database. Use the "X" button to remove a filter or the [Search panel](#interface_search) to add or remove filters.
 
 ![alt filtering panel][filtering]
+
+
+In addition, in this sections there is a "Go to" icon <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/buttonGoTo.svg" alt="Button 'Go to'">. Steps example:
+1. You search in the [Search panel](#interface_search) for a locus (_region_ or _gene_). 
+2. You navigate in igv (you can zoom with - or + button, selected another chromosme from selection, or move on this chromosome...). 
+   
+ <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/IGV_buttons.svg" alt="IGV buttons">
+
+3. Click the "Go to" icon.
+4. If you want remove this anchor, remove the _region_ or _gene_ filter by clicking "X" button.
 
 
 ## <a name="annotations">CNV annotations</a>
