@@ -80,8 +80,23 @@ In addition, in this sections there is a "Go to" icon <img src="https://github.c
    
  <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/igv_toolbar.svg" alt="IGV buttons">
 
-3. Click the "Go to" icon.
+3. Click the "Go to" icon <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/buttonGoTo.svg" alt="'Go to' button">.
 4. If you want remove this anchor, remove the _region_ or _gene_ filter by clicking "X" button.
+
+#### <a name="igv_panel">IGV Buttons</a>
+
+* Cursor guide: show line cursor.
+* Center line: show line in the center from IGV.
+* Track: Show/Hide name tracks.
+* Sample name: Show/Hide name from files.
+* Save SGV: Download image.
+* - or + : Increases or decreases the locus.
+* <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/igv_config.svg" alt="IGV config">:
+   * Set track height: Increases or decreases the height of the track that displays the information.
+ 
+      NOTE: In the case of the CNV track, use scroll to display information for all samples.
+
+   * Display mode: Depending on the type of track display the information in different ways (squish, spand or collapse).
 
 
 ## <a name="annotations">CNV annotations</a>
