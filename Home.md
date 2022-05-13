@@ -74,7 +74,7 @@ The filtering status section provides a summary of the filters applied to the CN
 ![alt filtering panel][filtering]
 
 
-In addition, in this sections there is a "Go to" icon <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/buttonGoTo.svg" alt="Button 'Go to'">. Steps example:
+In addition, in this sections there is a "Go to" icon <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/buttonGoTo.svg" alt="'Go to' button">. Steps example:
 1. You search in the [Search panel](#interface_search) for a locus (_region_ or _gene_). 
 2. You navigate in igv (you can zoom with - or + button, selected another chromosme from selection, or move on this chromosome...). 
    
