@@ -92,9 +92,11 @@ In addition, in this sections there is a "Go to" button <img src="https://github
 * Save SGV: Download image.
 * - or + : Increases or decreases the locus.
 * <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/igv_config_view.svg" alt="IGV config view"> button:
-   * Set track height: Increases or decreases the height of the track that displays the information.
-      NOTE: In the case of the CNV track, use scroll to display information for all samples.
+   * Set track height: Increases or decreases the height of the track that displays the information.      
    * Display mode: Depending on the type of track display the information in different ways (squish, spand or collapse).
+
+
+**NOTE**: In the case of the CNV track, **use scroll** to display information for all samples.
 
 
 ## <a name="annotations">CNV annotations</a>
