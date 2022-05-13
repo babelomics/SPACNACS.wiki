@@ -78,7 +78,7 @@ In addition, in this sections there is a "Go to" icon <img src="https://github.c
 1. You search in the [Search panel](#interface_search) for a locus (_region_ or _gene_). 
 2. You navigate in igv (you can zoom with - or + button, selected another chromosme from selection, or move on this chromosome...). 
    
- <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/IGV_buttons.svg" alt="IGV buttons">
+ <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/igv_toolbar.svg" alt="IGV buttons">
 
 3. Click the "Go to" icon.
 4. If you want remove this anchor, remove the _region_ or _gene_ filter by clicking "X" button.
