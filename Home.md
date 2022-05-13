@@ -74,13 +74,13 @@ The filtering status section provides a summary of the filters applied to the CN
 ![alt filtering panel][filtering]
 
 
-In addition, in this sections there is a "Go to" icon <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/buttonGoTo.svg" alt="'Go to' button">. Steps example:
+In addition, in this sections there is a "Go to" button <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/buttonGoTo.svg" alt="'Go to' button"> . Steps example:
 1. You search in the [Search panel](#interface_search) for a locus (_region_ or _gene_). 
 2. You navigate in igv (you can zoom with - or + button, selected another chromosme from selection, or move on this chromosome...). 
    
  <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/igv_toolbar.svg" alt="IGV buttons">
 
-3. Click the "Go to" icon <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/buttonGoTo.svg" alt="'Go to' button">.
+3. Click the  button <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/buttonGoTo.svg" alt="'Go to' button"> "Go to".
 4. If you want remove this anchor, remove the _region_ or _gene_ filter by clicking "X" button.
 
 #### <a name="igv_panel">IGV Buttons</a>
@@ -91,7 +91,7 @@ In addition, in this sections there is a "Go to" icon <img src="https://github.c
 * Sample name: Show/Hide name from files.
 * Save SGV: Download image.
 * - or + : Increases or decreases the locus.
-* <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/igv_config_view.svg" alt="IGV config view">:
+* <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/igv_config_view.svg" alt="IGV config view"> button:
    * Set track height: Increases or decreases the height of the track that displays the information.
       NOTE: In the case of the CNV track, use scroll to display information for all samples.
    * Display mode: Depending on the type of track display the information in different ways (squish, spand or collapse).
