@@ -90,7 +90,7 @@ In addition, in this sections there is a "Go to" button <img src="https://github
 * Track: Show/Hide name tracks.
 * Sample name: Show/Hide name from files.
 * Save SGV: Download image.
-* - or + : Increases or decreases the locus.
+* "+" or "-" : Increases or decreases the locus.
 * <img src="https://github.com/babelomics/SPACNACS/blob/develop/images/igv_config_view.svg" alt="IGV config view"> button:
    * Set track height: Increases or decreases the height of the track that displays the information.      
    * Display mode: Depending on the type of track display the information in different ways (squish, spand or collapse).
