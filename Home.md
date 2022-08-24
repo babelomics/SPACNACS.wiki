@@ -12,8 +12,9 @@ SPACNACS is an open resource available at [http://csvs.clinbioinfosspa.es/spacna
     1. [Overview](#interface_overview)
     1. [Search panel](#interface_search)
     1. [Filtering status panel](#interface_filter)
- 1. [CNV annotations](#annotations)
- 1. [Citation](#citation)
+ 2. [CNV annotations](#annotations)
+ 3. [Beacon](#beacon)
+ 4. [Citation](#citation)
 
 
 ## <a name="interface">Web interface</a>
@@ -114,6 +115,41 @@ We provide and extensive annotation of CNVs with clinical relevant databases. A 
 
 * **UCSC**. The wgEncodeEH000322 track from [UCSC](hgdownload.soe.ucsc.edu) provides information about the mappability of the genome. This annotation can be useful to detect false positives and biases in CNV prediction technologies/tools.
 
+## <a name="beacon">Beacon</a>
+SPACNACS implements a Beacon ([version 1.0](https://github.com/ga4gh-beacon/specification)), a standard protocol used to query the database to check whether a specific region is involved in a CNV. 
+
+The [Beacon](https://beacon-project.io/) is an initiative of the Global Alliance for Genomics & Health (GA4GH) that allows genomic data sharing across federated networks.
+
+The Beacon is a web-accessible service that can be queried for information about one specific allele at a time. Here,  
+the Beacon allows queries on amplifications or deletions that involve regions.
+
+Since the definition of the boundaries of the CNVs is often difficult, the Beacon allows querying with ranges.
+
+For example, in de web CNV: 1:8:22,138,284-22,138,339  
+
+   ![alt cnv_request][cnvRequest]
+
+Steps:
+ 1. Search within an interval of +/- 10 nucleotides the query would be as follows:
+   * chromosome: 8 
+   * start: 22138273-22138293 (startMin-startMax)
+   * end: 22138328-22138348 (endMin-endMax)
+ 
+ 2. Use this url
+
+ 
+    * http://csvs.clinbioinfosspa.es:8080/spacnacs-ga4gh-beacon-v1/query?referenceName=[chromosome]&referenceBases=N&assemblyId=GRCh37&startMin=[starMin]&startMax=[starMax]&endMin=[endMin]&endMax=[endMax]
+
+Generate url:
+
+    * http://csvs.clinbioinfosspa.es:8080/spacnacs-ga4gh-beacon-v1/query?referenceName=8&referenceBases=N&assemblyId=GRCh37&startMin=22138273&startMax=22138293&endMin=22138328&endMax=22138348
+
+ 3. Result:
+
+    ![alt beacon response][beaconResponse]
+
+SPACNACS is participating in the definition of Beacon specifications for CNV-related queries in the new Beacon 2.0 standard, currently under development .
+
 
 ## <a name="citation">Citation</a>
 By downloading data from the Spanish CNV DataBase you accept the obligation of acknowledge its use in any publication, presentation, conference, poster or any public event in which you present results obtained in any way using the data downloaded.
@@ -125,13 +161,13 @@ To acknowledge the use of Spanish CNV Database data use a sentence similar to th
 
 
 
-
-
 [fig1]: https://github.com/babelomics/SPACNACS/blob/develop/images/interface.svg "Web interface"
 [searchRegion]: https://github.com/babelomics/SPACNACS/blob/develop/images/searchRegion.svg "search region"
 [igvToolbar]: https://github.com/babelomics/SPACNACS/blob/develop/images/igv_toolbar.svg "igv toolbar"
 [annotation]: https://github.com/babelomics/SPACNACS/blob/develop/images/annotation.svg "annotation"
 [filtering]: https://github.com/babelomics/SPACNACS/blob/develop/images/filteringSection.svg "filtering panel"
+[cnvRequest]: https://github.com/babelomics/SPACNACS/blob/develop/images/cnvRequest.png "cnv request"
+[beaconResponse]: https://github.com/babelomics/SPACNACS/blob/develop/images/beaconResponse.png "beacon response"
 
 
 
