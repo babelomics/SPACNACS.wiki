@@ -132,7 +132,7 @@ For example, CNV: 1:8:22,138,284-22,138,339
 Steps:
  1. Search within an interval of +/- 10 nucleotides the query would be as follows (Beacon is based-0):
    * chromosome: 8 
-   * start: 22138274-22138294 (startMin-startMax)
+   * start: 22138273-22138293 (startMin-startMax)
    * end: 22138328-22138348 (endMin-endMax)
  
  2. Use this url
@@ -141,7 +141,7 @@ Steps:
     http://csvs.clinbioinfosspa.es:8080/spacnacs-ga4gh-beacon-v1/query?referenceName=[chromosome]&referenceBases=N&assemblyId=GRCh37&startMin=[starMin]&startMax=[starMax]&endMin=[endMin]&endMax=[endMax]
 
 Generate url with CNV data:
- * http://csvs.clinbioinfosspa.es:8080/spacnacs-ga4gh-beacon-v1/query?referenceName=8&referenceBases=N&assemblyId=GRCh37&startMin=22138274&startMax=22138294&endMin=22138328&endMax=22138348
+ * http://csvs.clinbioinfosspa.es:8080/spacnacs-ga4gh-beacon-v1/query?referenceName=8&referenceBases=N&assemblyId=GRCh37&startMin=22138273&startMax=22138293&endMin=22138328&endMax=22138348
 
  3. Result:
 
