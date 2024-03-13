@@ -138,10 +138,10 @@ Steps:
  2. Use this url
 
 
-    http://csvs.clinbioinfosspa.es:8080/spacnacs-ga4gh-beacon-v1/query?referenceName=[chromosome]&referenceBases=N&assemblyId=GRCh37&startMin=[starMin]&startMax=[starMax]&endMin=[endMin]&endMax=[endMax]
+    https://juliet.clinbioinfosspa.es:8443/spacnacs-ga4gh-beacon-v1/query?referenceName=[chromosome]&referenceBases=N&assemblyId=GRCh37&startMin=[starMin]&startMax=[starMax]&endMin=[endMin]&endMax=[endMax]
 
 Generate url with CNV data:
- * http://csvs.clinbioinfosspa.es:8080/spacnacs-ga4gh-beacon-v1/query?referenceName=8&referenceBases=N&assemblyId=GRCh37&startMin=22138273&startMax=22138293&endMin=22138328&endMax=22138348
+ * https://juliet.clinbioinfosspa.es:8443/spacnacs-ga4gh-beacon-v1/query?referenceName=8&referenceBases=N&assemblyId=GRCh37&startMin=22138273&startMax=22138293&endMin=22138328&endMax=22138348
 
  3. Result:
 
@@ -153,11 +153,9 @@ SPACNACS is participating in the definition of Beacon specifications for CNV-rel
 ## <a name="citation">Citation</a>
 By downloading data from the Spanish CNV DataBase you accept the obligation of acknowledge its use in any publication, presentation, conference, poster or any public event in which you present results obtained in any way using the data downloaded.
 
-To acknowledge the use of Spanish CNV Database data use a sentence similar to this one: “These results were obtained using Spanish CNV DataBase data (http://csvs.babelomics.org/spacnacs)".
+To acknowledge the use of Spanish CNV Database data use a sentence similar to this one: “These results were obtained using Spanish CNV DataBase data (https://csvs.clinbioinfosspa.es/spacnacs/) and in any publication you must cite the reference:-->
 
-<!-- and in any publication you must cite the reference:-->
-
-
+"Daniel López-López, Gema Roldán, Jose L Fernández-Rueda, Gerrit Bostelmann, Rosario Carmona, Virginia Aquino, Javier Perez-Florido, Francisco Ortuño, Guillermo Pita, Rocío Núñez-Torres,Anna González-Neira; CSVS Crowdsourcing Group; María Peña-Chilet, Joaquin Dopazo. doi:https://doi.org/10.1186/s40246-023-00466-8." 
 
 
 [fig1]: https://github.com/babelomics/SPACNACS/blob/develop/images/interface.svg "Web interface"
