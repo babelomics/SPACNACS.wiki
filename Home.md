@@ -153,7 +153,7 @@ SPACNACS is participating in the definition of Beacon specifications for CNV-rel
 ## <a name="citation">Citation</a>
 By downloading data from the Spanish CNV DataBase you accept the obligation of acknowledge its use in any publication, presentation, conference, poster or any public event in which you present results obtained in any way using the data downloaded.
 
-To acknowledge the use of Spanish CNV Database data use a sentence similar to this one: “These results were obtained using Spanish CNV DataBase data (https://csvs.clinbioinfosspa.es/spacnacs/) and in any publication you must cite the reference:-->
+To acknowledge the use of Spanish CNV Database data use a sentence similar to this one: “These results were obtained using Spanish CNV DataBase data (https://csvs.clinbioinfosspa.es/spacnacs/) and in any publication you must cite the reference:
 
 "Daniel López-López, Gema Roldán, Jose L Fernández-Rueda, Gerrit Bostelmann, Rosario Carmona, Virginia Aquino, Javier Perez-Florido, Francisco Ortuño, Guillermo Pita, Rocío Núñez-Torres,Anna González-Neira; CSVS Crowdsourcing Group; María Peña-Chilet, Joaquin Dopazo. doi:https://doi.org/10.1186/s40246-023-00466-8." 
 
